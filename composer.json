@@ -1,0 +1,28 @@
+{
+  "name": "harakasend/harakasend-php",
+  "description": "PHP client for the Haraka Send email API",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": [
+      "src/HarakaSend.php"
+    ]
+  },
+  "homepage": "https://harakasend.com",
+  "keywords": [
+    "email",
+    "email-api",
+    "transactional-email",
+    "smtp",
+    "harakasend"
+  ],
+  "support": {
+    "docs": "https://harakasend.com/docs",
+    "email": "support@harakasend.com"
+  }
+}
